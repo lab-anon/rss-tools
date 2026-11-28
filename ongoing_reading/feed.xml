@@ -5,7 +5,7 @@
     <atom:link href="https://lab-anon.github.io/rss-tools/ongoing_reading/feed.xml" rel="self" type="application/rss+xml" />
     <link>https://lab-anon.github.io/rss-tools/</link>
     <description>Ongoing Reading feeds</description>
-    <lastBuildDate>Sat, 28 Nov 2026 13:57:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:39:30 +0000</lastBuildDate>
     <language>en-US</language>
     <generator>rss-tools</generator>
     <item>
@@ -222,26 +222,6 @@
       <wfw:commentRss>https://getcomics.org/other-comics/robocop-roulette-1-4-1993-1994/feed/</wfw:commentRss>
       <slash:comments>0</slash:comments>
       <wp9:post-id>410022</wp9:post-id>
-    </item>
-    <item>
-      <title>Alien vs. X-Men #2 (2026)</title>
-      <link>https://getcomics.org/marvel/alien-vs-x-men-2-2026/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:8e12516b009ee5ed2ee92f303044a36ff3b13ae4107244dd957df67cb87c4e1e</guid>
-      <comments>https://getcomics.org/marvel/alien-vs-x-men-2-2026/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Thu, 29 Oct 2026 14:28:28 +0000</pubDate>
-      <category>Marvel Comics</category>
-      <category>0-Day</category>
-      <category>Alien</category>
-      <category>X-Men</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p style="text-align: center;"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 83 MB&lt;/p&gt;
-&lt;p&gt;HERE COMES CABLE! He's come from the future with a handpicked team to put a stop to the alien decimation of Earth. But is it too little, too late for the surviving X-MEN... and all of humanity?! The new ALIEN QUEEN makes her terrifying presence known!&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/marvel/alien-vs-x-men-2-2026/"&gt;Alien vs. X-Men #2 (2026)&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/marvel/alien-vs-x-men-2-2026/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp9:post-id>409527</wp9:post-id>
     </item>
   </channel>
 </rss>
