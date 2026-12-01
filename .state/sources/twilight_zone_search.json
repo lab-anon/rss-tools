@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"bbe1140ae168b8857aa10c8b6af41efa\"",
+  "etag": "W/\"067bf31230cc334351ec28575202ff9b\"",
   "items": [],
   "last_changed_at": "2026-11-22T23:20:55.014347Z",
-  "last_checked_at": "2026-11-29T20:02:57.452420Z",
+  "last_checked_at": "2026-12-01T04:30:17.353975Z",
   "last_error": null,
-  "last_modified": "Sun, 29 Nov 2026 14:19:27 GMT",
-  "last_success_at": "2026-11-29T20:02:57.452420Z",
+  "last_modified": "Mon, 30 Nov 2026 09:31:42 GMT",
+  "last_success_at": "2026-12-01T04:30:17.353975Z",
   "link": "https://getcomics.org/search/twilight+zone/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
