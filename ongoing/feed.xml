@@ -5,7 +5,7 @@
     <atom:link href="https://lab-anon.github.io/rss-tools/ongoing/feed.xml" rel="self" type="application/rss+xml" />
     <link>https://lab-anon.github.io/rss-tools/</link>
     <description>Ongoing feeds</description>
-    <lastBuildDate>Fri, 04 Dec 2026 10:33:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:38:06 +0000</lastBuildDate>
     <language>en-US</language>
     <generator>rss-tools</generator>
     <item>
@@ -64,26 +64,6 @@
 </description>
       <wfw:commentRss>https://tomosmanga.com/manga-sakamoto-days/feed/</wfw:commentRss>
       <slash:comments>63</slash:comments>
-    </item>
-    <item>
-      <title>Exquisite Corpses – Fox Mask Killer #2 (2026)</title>
-      <link>https://getcomics.org/other-comics/exquisite-corpses-fox-mask-killer-2-2026/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:f1b2a3f1f7ef3b4a96035dddfb0b24b1d33fbc6686cbc0ccfb57530450a96f7d</guid>
-      <comments>https://getcomics.org/other-comics/exquisite-corpses-fox-mask-killer-2-2026/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Wed, 04 Nov 2026 18:13:53 +0000</pubDate>
-      <category>Other Comics</category>
-      <category>0-Day</category>
-      <category>Exquisite Corpses</category>
-      <category>Image Comics</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p style="text-align: center;"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 58 MB&lt;/p&gt;
-&lt;p&gt;Welcome to the Blackburn Plantation, South Carolina’s oldest seat of power. Fox Mask Killer accepted the invitation to visit, but only because it’s her last chance of keeping her daughter alive. What do the twin sisters who run this gothic estate want with the world’s deadliest retired assassin — and will she be able to stay retired for long?&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/other-comics/exquisite-corpses-fox-mask-killer-2-2026/"&gt;Exquisite Corpses &amp;#8211; Fox Mask Killer #2 (2026)&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/other-comics/exquisite-corpses-fox-mask-killer-2-2026/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp13:post-id>410115</wp13:post-id>
     </item>
   </channel>
 </rss>
