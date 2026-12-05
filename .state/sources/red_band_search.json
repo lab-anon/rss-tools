@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"757c01b8bec1bb5f33c0ccb9572af5e7\"",
+  "etag": "W/\"4311a7b3b04d7a13aae68f15e32169cb\"",
   "items": [],
   "last_changed_at": "2026-09-01T13:11:57.097558Z",
-  "last_checked_at": "2026-12-03T20:54:15.328600Z",
+  "last_checked_at": "2026-12-05T02:18:53.362147Z",
   "last_error": null,
-  "last_modified": "Thu, 03 Dec 2026 14:27:32 GMT",
-  "last_success_at": "2026-12-03T20:54:15.328600Z",
+  "last_modified": "Fri, 04 Dec 2026 23:24:39 GMT",
+  "last_success_at": "2026-12-05T02:18:53.362147Z",
   "link": "https://getcomics.org/search/red+band/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
