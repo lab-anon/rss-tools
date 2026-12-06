@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"4311a7b3b04d7a13aae68f15e32169cb\"",
+  "etag": "W/\"16d83b48db56965a0c8ff60afc86b403\"",
   "items": [],
   "last_changed_at": "2026-07-20T15:36:19.326448Z",
-  "last_checked_at": "2026-12-05T02:18:53.362147Z",
+  "last_checked_at": "2026-12-06T09:59:48.901678Z",
   "last_error": null,
-  "last_modified": "Fri, 04 Dec 2026 23:24:39 GMT",
-  "last_success_at": "2026-12-05T02:18:53.362147Z",
+  "last_modified": "Sat, 05 Dec 2026 12:55:25 GMT",
+  "last_success_at": "2026-12-06T09:59:48.901678Z",
   "link": "https://getcomics.org/search/saga+vol+tpb/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",

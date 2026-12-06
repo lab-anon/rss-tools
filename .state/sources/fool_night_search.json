@@ -1,11 +1,11 @@
 {
-  "etag": null,
+  "etag": "W/\"7edf7b046301985eeb5b1ab10b50d125\"",
   "items": [],
   "last_changed_at": "2026-07-20T15:36:19.326448Z",
-  "last_checked_at": "2026-12-05T02:18:53.362147Z",
+  "last_checked_at": "2026-12-06T09:59:48.901678Z",
   "last_error": null,
-  "last_modified": null,
-  "last_success_at": "2026-12-05T02:18:53.362147Z",
+  "last_modified": "Sun, 06 Dec 2026 02:27:34 GMT",
+  "last_success_at": "2026-12-06T09:59:48.901678Z",
   "link": "https://tomosmanga.com/search/fool+night/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
