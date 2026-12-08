@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"b35f1e99b5cf2416bb711186638aa202\"",
+  "etag": "W/\"c8125207a41304cea13f63b7a0589d06\"",
   "items": [],
   "last_changed_at": "2026-11-14T00:44:40.584296Z",
-  "last_checked_at": "2026-12-07T11:06:24.961737Z",
+  "last_checked_at": "2026-12-08T12:54:40.074685Z",
   "last_error": null,
-  "last_modified": "Sun, 06 Dec 2026 22:57:06 GMT",
-  "last_success_at": "2026-12-07T11:06:24.961737Z",
+  "last_modified": "Tue, 08 Dec 2026 06:30:12 GMT",
+  "last_success_at": "2026-12-08T12:54:40.074685Z",
   "link": "https://getcomics.org/search/nice+house+sea/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
