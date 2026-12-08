@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"91aaad4ac5b76c877e6abf3fb59924e4\"",
+  "etag": "W/\"5f48422f52d224670ac1d76ac7acfab3\"",
   "items": [],
   "last_changed_at": "2026-06-05T11:03:27.549309Z",
-  "last_checked_at": "2026-12-06T18:40:13.300709Z",
+  "last_checked_at": "2026-12-08T23:56:46.366700Z",
   "last_error": null,
-  "last_modified": "Sun, 06 Dec 2026 11:29:35 GMT",
-  "last_success_at": "2026-12-06T18:40:13.300709Z",
+  "last_modified": "Tue, 08 Dec 2026 23:19:53 GMT",
+  "last_success_at": "2026-12-08T23:56:46.366700Z",
   "link": "https://getcomics.org/search/league+of+extraordinary+gentlemen/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
