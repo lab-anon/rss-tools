@@ -5,7 +5,7 @@
     <atom:link href="https://lab-anon.github.io/rss-tools/tpb/feed.xml" rel="self" type="application/rss+xml" />
     <link>https://lab-anon.github.io/rss-tools/</link>
     <description>TPB feeds</description>
-    <lastBuildDate>Tue, 08 Dec 2026 23:57:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:46:35 +0000</lastBuildDate>
     <language>en-US</language>
     <generator>rss-tools</generator>
     <item>
@@ -2201,27 +2201,6 @@
       <wfw:commentRss>https://getcomics.org/other-comics/grim-vol-1-2-tpb-2023/feed/</wfw:commentRss>
       <slash:comments>0</slash:comments>
       <wp9:post-id>315562</wp9:post-id>
-    </item>
-    <item>
-      <title>Star Wars – Hyperspace Stories – The Bad Batch – Rogue Agents (TPB) (2026)</title>
-      <link>https://getcomics.org/other-comics/star-wars-hyperspace-stories-the-bad-batch-rogue-agents-tpb-2026/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:d56b6853babad4027792ee1e5b0e837dd2919863c5b83cb6f1b4147067210784</guid>
-      <comments>https://getcomics.org/other-comics/star-wars-hyperspace-stories-the-bad-batch-rogue-agents-tpb-2026/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Mon, 09 Nov 2026 10:44:39 +0000</pubDate>
-      <category>Other Comics</category>
-      <category>Non 0-Day</category>
-      <category>Star Wars</category>
-      <category>Star Wars - Hyperspace Stories</category>
-      <category>TPB</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p style="text-align: center;"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 386 MB&lt;/p&gt;
-&lt;p&gt;When a Separatist scientist and his dangerous invention go missing during the Clone Wars, Clone Force 99 is sent to track him down and prevent the device from falling into the wrong hands. But as Hunter, Wrecker, Crosshair, and Tech arrive at the scientist’s abandoned laboratory, they quickly realize that they aren’t the only ones on his trail…and that this mission will be different than any that they’ve faced before! The ensuing chase spans the galaxy as the Bad Batch races newfound foes from planet to planet in search of the scientist. If Clone Force 99 can’t reach him before their opponents do, it will spell disaster!&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/other-comics/star-wars-hyperspace-stories-the-bad-batch-rogue-agents-tpb-2026/"&gt;Star Wars &amp;#8211; Hyperspace Stories &amp;#8211; The Bad Batch &amp;#8211; Rogue Agents (TPB) (2026)&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/other-comics/star-wars-hyperspace-stories-the-bad-batch-rogue-agents-tpb-2026/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp9:post-id>410634</wp9:post-id>
     </item>
   </channel>
 </rss>
