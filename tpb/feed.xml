@@ -5,7 +5,7 @@
     <atom:link href="https://lab-anon.github.io/rss-tools/tpb/feed.xml" rel="self" type="application/rss+xml" />
     <link>https://lab-anon.github.io/rss-tools/</link>
     <description>TPB feeds</description>
-    <lastBuildDate>Wed, 09 Dec 2026 10:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:27:37 +0000</lastBuildDate>
     <language>en-US</language>
     <generator>rss-tools</generator>
     <item>
@@ -2159,48 +2159,6 @@
       <wfw:commentRss>https://getcomics.org/other-comics/deluge-tpb-2026/feed/</wfw:commentRss>
       <slash:comments>0</slash:comments>
       <wp9:post-id>410650</wp9:post-id>
-    </item>
-    <item>
-      <title>Narco (TPB) (2026)</title>
-      <link>https://getcomics.org/other-comics/narco-tpb-2026/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:b323f9aab501ee6d79511884cf4831a4410b3e54fe0001117b5a7ebd49a44b56</guid>
-      <comments>https://getcomics.org/other-comics/narco-tpb-2026/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Mon, 09 Nov 2026 10:50:48 +0000</pubDate>
-      <category>Other Comics</category>
-      <category>Image Comics</category>
-      <category>Narco</category>
-      <category>Non 0-Day</category>
-      <category>TPB</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p style="text-align: center;"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 187 MB&lt;/p&gt;
-&lt;p&gt;Marcus Wesphal has a rare form of narcolepsy: when he gets excited, he blacks out. He’s adapted: homebound life and a harmless infatuation with the girl next door. But when he witnesses her murder (and then immediately, annoyingly passes out) he becomes suspect #1. Now, he must leave his apartment to pursue a killer. Collects NARCO #1-5&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/other-comics/narco-tpb-2026/"&gt;Narco (TPB) (2026)&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/other-comics/narco-tpb-2026/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp9:post-id>410631</wp9:post-id>
-    </item>
-    <item>
-      <title>Grim Vol. 1 – 5 (TPB) (2023-2026)</title>
-      <link>https://getcomics.org/other-comics/grim-vol-1-2-tpb-2023/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:43194fe18a52026fe769d3e4ba88752bd74398977c0b3f5fbec0a3c8cf1214e8</guid>
-      <comments>https://getcomics.org/other-comics/grim-vol-1-2-tpb-2023/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Mon, 09 Nov 2026 10:47:53 +0000</pubDate>
-      <category>Other Comics</category>
-      <category>Boom Studios</category>
-      <category>Grim</category>
-      <category>Non 0-Day</category>
-      <category>TPB</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p style="text-align: center;"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2023-2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 2.6 GB&lt;/p&gt;
-&lt;p&gt;Jessica Harrow is dead. But her journey has only just begun! Discover the world of the afterlife, where Jessica has been recruited as a Reaper, tasked with ferrying countless souls to their final destination. But unlike the rest of the Reapers, she has no memory of what killed her and put her into this predicament. In order to unravel the mystery of her own demise, she'll have to solve an even bigger one - where is the actual GRIM REAPER?&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/other-comics/grim-vol-1-2-tpb-2023/"&gt;Grim Vol. 1 &amp;#8211; 5 (TPB) (2023-2026)&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/other-comics/grim-vol-1-2-tpb-2023/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp9:post-id>315562</wp9:post-id>
     </item>
   </channel>
 </rss>
