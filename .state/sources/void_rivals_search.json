@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"66dc2e1db32549bcd3278bc8c5ced76a\"",
+  "etag": "W/\"ca7f0136d3763c6b1d4ddf580fd7e264\"",
   "items": [
     {
       "item_xml": "<item xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:wp9=\"com-wordpress:feed-additions:1\">\n\t\t<title>Void Rivals #36 (2026)</title>\n\t\t<link>https://getcomics.org/other-comics/void-rivals-36-2026/</link>\n\t\t\t\t\t<comments>https://getcomics.org/other-comics/void-rivals-36-2026/#respond</comments>\n\t\t\n\t\t<dc:creator>The Comic Guy</dc:creator>\n\t\t<pubDate>Wed, 25 Nov 2026 15:07:37 +0000</pubDate>\n\t\t\t\t<category>Other Comics</category>\n\t\t<category>0-Day</category>\n\t\t<category>Image Comics</category>\n\t\t<category>Void Rivals</category>\n\t\t<guid isPermaLink=\"false\" />\n\n\t\t\t\t\t<description>&lt;p&gt;GetComics.info ~&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 42 MB&lt;/p&gt;\n&lt;p&gt;Brother and sister reunited, but the reunion is not without conflict! That's right, it's Proximus vs. Solila as we learn more about their tragic childhood in Zertonia. Seriously, though. More ROM this issue!&lt;/p&gt;\n&lt;p&gt;The post &lt;a href=\"https://getcomics.org/other-comics/void-rivals-36-2026/\"&gt;Void Rivals #36 (2026)&lt;/a&gt; appeared first on &lt;a href=\"https://getcomics.org\"&gt;GetComics&lt;/a&gt;&lt;/p&gt;\n</description>\n\t\t\n\t\t\t\t\t<wfw:commentRss>https://getcomics.org/other-comics/void-rivals-36-2026/feed/</wfw:commentRss>\n\t\t\t<slash:comments>0</slash:comments>\n\t\t\n\t\t\n\t\t<wp9:post-id>411917</wp9:post-id>\t</item>\n\t\t",
@@ -11,10 +11,10 @@
     }
   ],
   "last_changed_at": "2026-11-28T04:35:33.027252Z",
-  "last_checked_at": "2026-12-10T01:19:58.082811Z",
+  "last_checked_at": "2026-12-11T08:21:52.566588Z",
   "last_error": null,
-  "last_modified": "Wed, 09 Dec 2026 22:12:44 GMT",
-  "last_success_at": "2026-12-10T01:19:58.082811Z",
+  "last_modified": "Thu, 10 Dec 2026 21:58:39 GMT",
+  "last_success_at": "2026-12-11T08:21:52.566588Z",
   "link": "https://getcomics.org/search/void+rivals/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
