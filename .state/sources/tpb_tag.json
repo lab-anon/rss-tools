@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"9f12a8fe233a24e088f07a11a9666401\"",
+  "etag": "W/\"12283919a4f97c6a2a9964cdec10530d\"",
   "items": [
     {
       "item_xml": "<item xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:wp9=\"com-wordpress:feed-additions:1\">\n\t\t<title>Superman by Grant Morrison Omnibus (2021)</title>\n\t\t<link>https://getcomics.org/dc/superman-by-grant-morrison-omnibus-2021/</link>\n\t\t\t\t\t<comments>https://getcomics.org/dc/superman-by-grant-morrison-omnibus-2021/#respond</comments>\n\t\t\n\t\t<dc:creator>The Comic Guy</dc:creator>\n\t\t<pubDate>Mon, 14 Dec 2026 06:52:30 +0000</pubDate>\n\t\t\t\t<category>DC Comics</category>\n\t\t<category>Non 0-Day</category>\n\t\t<category>Superman</category>\n\t\t<category>TPB</category>\n\t\t<guid isPermaLink=\"false\">https://getcomics.org/?p=413375</guid>\n\n\t\t\t\t\t<description>&lt;p&gt;GetComics.info ~&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2021 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 1.2 GB&lt;/p&gt;\n&lt;p&gt;Collecting the entirety of Morrison's epic saga, this New 52 era Superman omnibus celebrates and explores new facets of the Superman mythos. The compelling and deliberate Superman stories in this collection showcase his quintessential character and determination in a world that doesn't know what to make of him. A milestone in The New 52, this omnibus is jam-packed with action, adventure, shocking secrets, parallel Earths, deadly encounters with the Anti-Superman Army, Brainiac, Metal-zero and so much more! Collects Action Comics #0-18 and Action Comics Annual #1&lt;/p&gt;\n&lt;p&gt;The post &lt;a href=\"https://getcomics.org/dc/superman-by-grant-morrison-omnibus-2021/\"&gt;Superman by Grant Morrison Omnibus (2021)&lt;/a&gt; appeared first on &lt;a href=\"https://getcomics.org\"&gt;GetComics&lt;/a&gt;&lt;/p&gt;\n</description>\n\t\t\n\t\t\t\t\t<wfw:commentRss>https://getcomics.org/dc/superman-by-grant-morrison-omnibus-2021/feed/</wfw:commentRss>\n\t\t\t<slash:comments>0</slash:comments>\n\t\t\n\t\t\n\t\t<wp9:post-id>413375</wp9:post-id>\t</item>\n\t\t",
@@ -776,21 +776,13 @@
       "published_at": "2026-11-17T14:14:50Z",
       "stable_id": "1155191dee1faba56faff74acc427bbd89e8d90a175f6c45811cc28dff2dfe54",
       "title": "Marvel Creator Collection Vol. 2 \u2013 \u2018Whatever Happened to Scorpio\u2019 The Complete Jim Steranko at Marvel (2026)"
-    },
-    {
-      "item_xml": "<item xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:wp9=\"com-wordpress:feed-additions:1\">\n\t\t<title>DC Pride \u2013 Better Together (TPB) (2024)</title>\n\t\t<link>https://getcomics.org/dc/dc-pride-better-together-tpb-2024/</link>\n\t\t\t\t\t<comments>https://getcomics.org/dc/dc-pride-better-together-tpb-2024/#respond</comments>\n\t\t\n\t\t<dc:creator>The Comic Guy</dc:creator>\n\t\t<pubDate>Mon, 16 Nov 2026 21:37:44 +0000</pubDate>\n\t\t\t\t<category>DC Comics</category>\n\t\t<category>DC Pride</category>\n\t\t<category>Non 0-Day</category>\n\t\t<category>TPB</category>\n\t\t<guid isPermaLink=\"false\">https://getcomics.org/?p=411248</guid>\n\n\t\t\t\t\t<description>&lt;p&gt;GetComics.info ~&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2024 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 426 MB&lt;/p&gt;\n&lt;p&gt;DC Pride is back again with a brave, bold, and all-new collection of stories starring DC\u2019s stable of fan-favorite LGBTQIA+ characters\u2014many of whom will find themselves in thrilling team-ups the likes of which you\u2019ve never seen before!&lt;/p&gt;\n&lt;p&gt;The post &lt;a href=\"https://getcomics.org/dc/dc-pride-better-together-tpb-2024/\"&gt;DC Pride &amp;#8211; Better Together (TPB) (2024)&lt;/a&gt; appeared first on &lt;a href=\"https://getcomics.org\"&gt;GetComics&lt;/a&gt;&lt;/p&gt;\n</description>\n\t\t\n\t\t\t\t\t<wfw:commentRss>https://getcomics.org/dc/dc-pride-better-together-tpb-2024/feed/</wfw:commentRss>\n\t\t\t<slash:comments>0</slash:comments>\n\t\t\n\t\t\n\t\t<wp9:post-id>411248</wp9:post-id>\t</item>\n\t",
-      "link": "https://getcomics.org/dc/dc-pride-better-together-tpb-2024/",
-      "normalized_link": "https://getcomics.org/dc/dc-pride-better-together-tpb-2024",
-      "published_at": "2026-11-16T21:37:44Z",
-      "stable_id": "a30392c2333a58ba1342ac274b5564192ea310b98d4c1327d03dc20c2490efe0",
-      "title": "DC Pride \u2013 Better Together (TPB) (2024)"
     }
   ],
-  "last_changed_at": "2026-12-16T04:57:19.557064Z",
-  "last_checked_at": "2026-12-16T15:53:32.157411Z",
+  "last_changed_at": "2026-12-16T22:55:57.101204Z",
+  "last_checked_at": "2026-12-16T22:55:57.101204Z",
   "last_error": null,
-  "last_modified": "Wed, 16 Dec 2026 15:55:28 GMT",
-  "last_success_at": "2026-12-16T15:53:32.157411Z",
+  "last_modified": "Wed, 16 Dec 2026 22:13:00 GMT",
+  "last_success_at": "2026-12-16T22:55:57.101204Z",
   "link": "https://getcomics.org/tag/tpb/feed/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",

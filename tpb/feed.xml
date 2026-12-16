@@ -5,7 +5,7 @@
     <atom:link href="https://lab-anon.github.io/rss-tools/tpb/feed.xml" rel="self" type="application/rss+xml" />
     <link>https://lab-anon.github.io/rss-tools/</link>
     <description>TPB feeds</description>
-    <lastBuildDate>Wed, 16 Dec 2026 16:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:56:07 +0000</lastBuildDate>
     <language>en-US</language>
     <generator>rss-tools</generator>
     <item>
@@ -2097,26 +2097,6 @@
       <wfw:commentRss>https://getcomics.org/marvel/marvel-creator-collection-vol-2-whatever-happened-to-scorpio-the-complete-jim-steranko-at-marvel-2026/feed/</wfw:commentRss>
       <slash:comments>0</slash:comments>
       <wp9:post-id>411492</wp9:post-id>
-    </item>
-    <item>
-      <title>DC Pride – Better Together (TPB) (2024)</title>
-      <link>https://getcomics.org/dc/dc-pride-better-together-tpb-2024/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:a30392c2333a58ba1342ac274b5564192ea310b98d4c1327d03dc20c2490efe0</guid>
-      <comments>https://getcomics.org/dc/dc-pride-better-together-tpb-2024/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Mon, 16 Nov 2026 21:37:44 +0000</pubDate>
-      <category>DC Comics</category>
-      <category>DC Pride</category>
-      <category>Non 0-Day</category>
-      <category>TPB</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p style="text-align: center;"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2024 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 426 MB&lt;/p&gt;
-&lt;p&gt;DC Pride is back again with a brave, bold, and all-new collection of stories starring DC’s stable of fan-favorite LGBTQIA+ characters—many of whom will find themselves in thrilling team-ups the likes of which you’ve never seen before!&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/dc/dc-pride-better-together-tpb-2024/"&gt;DC Pride &amp;#8211; Better Together (TPB) (2024)&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/dc/dc-pride-better-together-tpb-2024/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp9:post-id>411248</wp9:post-id>
     </item>
   </channel>
 </rss>
