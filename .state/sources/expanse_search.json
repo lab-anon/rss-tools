@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"152ef94a34f19b82e5ebcf69b2d39ab2\"",
+  "etag": "W/\"4954b38d87863d48d7617ed75c21d3fa\"",
   "items": [],
   "last_changed_at": "2026-09-23T00:05:35.967709Z",
-  "last_checked_at": "2026-12-15T10:42:02.130561Z",
+  "last_checked_at": "2026-12-16T15:53:32.157411Z",
   "last_error": null,
-  "last_modified": "Tue, 15 Dec 2026 07:47:32 GMT",
-  "last_success_at": "2026-12-15T10:42:02.130561Z",
+  "last_modified": "Wed, 16 Dec 2026 15:35:48 GMT",
+  "last_success_at": "2026-12-16T15:53:32.157411Z",
   "link": "https://getcomics.org/search/expanse/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
