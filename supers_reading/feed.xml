@@ -5,7 +5,7 @@
     <atom:link href="https://lab-anon.github.io/rss-tools/supers_reading/feed.xml" rel="self" type="application/rss+xml" />
     <link>https://lab-anon.github.io/rss-tools/</link>
     <description>Supers Reading feeds</description>
-    <lastBuildDate>Thu, 17 Dec 2026 10:50:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:15:42 +0000</lastBuildDate>
     <language>en-US</language>
     <generator>rss-tools</generator>
     <item>
@@ -149,22 +149,6 @@
       <wfw:commentRss>https://getcomics.org/marvel/ultimate-spider-man-omnibus-vol-1-2022/feed/</wfw:commentRss>
       <slash:comments>0</slash:comments>
       <wp9:post-id>286950</wp9:post-id>
-    </item>
-    <item>
-      <title>The Ultimate Digital Comic Reading Setup on iPad</title>
-      <link>https://getcomics.org/news/the-ultimate-digital-comic-reading-setup-on-ipad/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:d1c1eb2c3389a00d48c458024064fa9de40b617bd6838839f8a20ea54dff0210</guid>
-      <comments>https://getcomics.org/news/the-ultimate-digital-comic-reading-setup-on-ipad/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Tue, 17 Nov 2026 14:04:43 +0000</pubDate>
-      <category>News</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p&gt;A reader-first guide to better viewing angles, fewer power interruptions, and a comic library that stays out of the way.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/news/the-ultimate-digital-comic-reading-setup-on-ipad/"&gt;The Ultimate Digital Comic Reading Setup on iPad&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/news/the-ultimate-digital-comic-reading-setup-on-ipad/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp9:post-id>411489</wp9:post-id>
     </item>
   </channel>
 </rss>

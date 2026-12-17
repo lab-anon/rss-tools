@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"4a7884a66516f11b563bfca58defeb16\"",
+  "etag": null,
   "items": [],
   "last_changed_at": "2026-07-20T15:36:19.326448Z",
-  "last_checked_at": "2026-12-17T10:49:24.442802Z",
-  "last_error": "mismatched tag: line 93, column 2",
-  "last_modified": "Sun, 13 Dec 2026 22:21:35 GMT",
-  "last_success_at": "2026-12-15T10:42:02.130561Z",
+  "last_checked_at": "2026-12-17T17:06:53.180644Z",
+  "last_error": null,
+  "last_modified": null,
+  "last_success_at": "2026-12-17T17:06:53.180644Z",
   "link": "https://tomosmanga.com/search/frieren/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
