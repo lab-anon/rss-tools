@@ -5,7 +5,7 @@
     <atom:link href="https://lab-anon.github.io/rss-tools/ongoing_reading/feed.xml" rel="self" type="application/rss+xml" />
     <link>https://lab-anon.github.io/rss-tools/</link>
     <description>Ongoing Reading feeds</description>
-    <lastBuildDate>Fri, 18 Dec 2026 23:24:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:17:26 +0000</lastBuildDate>
     <language>en-US</language>
     <generator>rss-tools</generator>
     <item>
@@ -167,26 +167,6 @@
       <wfw:commentRss>https://getcomics.org/other-comics/archie-vs-the-terminator-2-2026/feed/</wfw:commentRss>
       <slash:comments>0</slash:comments>
       <wp9:post-id>411396</wp9:post-id>
-    </item>
-    <item>
-      <title>W0rldtr33 #22 (2026)</title>
-      <link>https://getcomics.org/other-comics/w0rldtr33-22-2026/</link>
-      <guid isPermaLink="false">rss-tools:link-sha256:09c8f6cdb158e9360fe60b8581eca7c250543d524641cc521646e58fea691a4b</guid>
-      <comments>https://getcomics.org/other-comics/w0rldtr33-22-2026/#respond</comments>
-      <dc:creator>The Comic Guy</dc:creator>
-      <pubDate>Thu, 19 Nov 2026 03:09:09 +0000</pubDate>
-      <category>Other Comics</category>
-      <category>0-Day</category>
-      <category>Image Comics</category>
-      <category>W0rldtr33</category>
-      <description>&lt;p&gt;GetComics.info ~&lt;/p&gt;
-&lt;p style="text-align: center;"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 131 MB&lt;/p&gt;
-&lt;p&gt;It’s almost the end of the world, and PH34R is tired of waiting for her promised apocalypse. She’s ready to get back to what she does best. God help anyone in her crosshairs. W0RLDTR33’s most monumental arc continues here in truly murderous fashion!&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://getcomics.org/other-comics/w0rldtr33-22-2026/"&gt;W0rldtr33 #22 (2026)&lt;/a&gt; appeared first on &lt;a href="https://getcomics.org"&gt;GetComics&lt;/a&gt;&lt;/p&gt;
-</description>
-      <wfw:commentRss>https://getcomics.org/other-comics/w0rldtr33-22-2026/feed/</wfw:commentRss>
-      <slash:comments>0</slash:comments>
-      <wp9:post-id>411382</wp9:post-id>
     </item>
   </channel>
 </rss>
