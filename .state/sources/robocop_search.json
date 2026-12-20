@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"3ae8e0bb088c7bc8c55855a9bff5347e\"",
+  "etag": "W/\"ddef2a7f5365f80c794bc4b67f18f1ae\"",
   "items": [],
   "last_changed_at": "2026-12-01T23:31:46.951892Z",
-  "last_checked_at": "2026-12-19T19:35:17.456378Z",
+  "last_checked_at": "2026-12-20T23:08:52.375411Z",
   "last_error": null,
-  "last_modified": "Sat, 19 Dec 2026 14:27:54 GMT",
-  "last_success_at": "2026-12-19T19:35:17.456378Z",
+  "last_modified": "Sun, 20 Dec 2026 11:45:03 GMT",
+  "last_success_at": "2026-12-20T23:08:52.375411Z",
   "link": "https://getcomics.org/search/robocop/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
