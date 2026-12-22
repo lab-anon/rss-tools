@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"ddef2a7f5365f80c794bc4b67f18f1ae\"",
+  "etag": "W/\"9ce662f8a4ef5f7ed325f0da91e56d77\"",
   "items": [],
   "last_changed_at": "2026-06-04T18:58:51.966788Z",
-  "last_checked_at": "2026-12-20T14:08:27.469720Z",
+  "last_checked_at": "2026-12-22T18:52:47.239683Z",
   "last_error": null,
-  "last_modified": "Sun, 20 Dec 2026 11:45:03 GMT",
-  "last_success_at": "2026-12-20T14:08:27.469720Z",
+  "last_modified": "Tue, 22 Dec 2026 12:52:11 GMT",
+  "last_success_at": "2026-12-22T18:52:47.239683Z",
   "link": "https://getcomics.org/search/white+knight/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
