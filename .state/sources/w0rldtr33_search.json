@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"ddef2a7f5365f80c794bc4b67f18f1ae\"",
+  "etag": "W/\"157b3fd5a031e708c1e5b0ab22ca46af\"",
   "items": [],
   "last_changed_at": "2026-12-19T19:35:17.456378Z",
-  "last_checked_at": "2026-12-20T23:08:52.375411Z",
+  "last_checked_at": "2026-12-22T03:04:32.074612Z",
   "last_error": null,
-  "last_modified": "Sun, 20 Dec 2026 11:45:03 GMT",
-  "last_success_at": "2026-12-20T23:08:52.375411Z",
+  "last_modified": "Tue, 22 Dec 2026 02:35:08 GMT",
+  "last_success_at": "2026-12-22T03:04:32.074612Z",
   "link": "https://getcomics.org/search/w0rldtr33/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",

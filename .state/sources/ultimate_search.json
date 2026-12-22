@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"ddef2a7f5365f80c794bc4b67f18f1ae\"",
+  "etag": "W/\"157b3fd5a031e708c1e5b0ab22ca46af\"",
   "items": [
     {
       "item_xml": "<item xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:wp9=\"com-wordpress:feed-additions:1\">\n\t\t<title>Savage Dragon Ultimate Collection Vol. 4 (TPB) (2026)</title>\n\t\t<link>https://getcomics.org/other-comics/savage-dragon-ultimate-collection-vol-4-tpb-2026/</link>\n\t\t\t\t\t<comments>https://getcomics.org/other-comics/savage-dragon-ultimate-collection-vol-4-tpb-2026/#respond</comments>\n\t\t\n\t\t<dc:creator>The Comic Guy</dc:creator>\n\t\t<pubDate>Sat, 12 Dec 2026 22:34:01 +0000</pubDate>\n\t\t\t\t<category>Other Comics</category>\n\t\t<category>Image Comics</category>\n\t\t<category>Non 0-Day</category>\n\t\t<category>Savage Dragon</category>\n\t\t<category>TPB</category>\n\t\t<guid isPermaLink=\"false\" />\n\n\t\t\t\t\t<description>&lt;p&gt;GetComics.info ~&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 2.4 GB&lt;/p&gt;\n&lt;p&gt;The last days of Savage Dragon with the Chicago police as he takes on the combined might of the notorious Vicious Circle! Savage Dragon heads up Special Operations Strikeforce! Featuring the wedding of the century guest starring a cast of thousands! Mars Attacks! Darklord! Thor vs Herakles! Dread-Knight! Powerhouse! BrainiApe! Collects SAVAGE DRAGON #36-50&lt;/p&gt;\n&lt;p&gt;The post &lt;a href=\"https://getcomics.org/other-comics/savage-dragon-ultimate-collection-vol-4-tpb-2026/\"&gt;Savage Dragon Ultimate Collection Vol. 4 (TPB) (2026)&lt;/a&gt; appeared first on &lt;a href=\"https://getcomics.org\"&gt;GetComics&lt;/a&gt;&lt;/p&gt;\n</description>\n\t\t\n\t\t\t\t\t<wfw:commentRss>https://getcomics.org/other-comics/savage-dragon-ultimate-collection-vol-4-tpb-2026/feed/</wfw:commentRss>\n\t\t\t<slash:comments>0</slash:comments>\n\t\t\n\t\t\n\t\t<wp9:post-id>413325</wp9:post-id>\t</item>\n\t\t",
@@ -43,10 +43,10 @@
     }
   ],
   "last_changed_at": "2026-12-19T19:35:17.456378Z",
-  "last_checked_at": "2026-12-20T23:08:52.375411Z",
+  "last_checked_at": "2026-12-22T03:04:32.074612Z",
   "last_error": null,
-  "last_modified": "Sun, 20 Dec 2026 11:45:03 GMT",
-  "last_success_at": "2026-12-20T23:08:52.375411Z",
+  "last_modified": "Tue, 22 Dec 2026 02:35:08 GMT",
+  "last_success_at": "2026-12-22T03:04:32.074612Z",
   "link": "https://getcomics.org/search/ultimate/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
