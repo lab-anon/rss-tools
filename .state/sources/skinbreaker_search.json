@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"157b3fd5a031e708c1e5b0ab22ca46af\"",
+  "etag": "W/\"62936edc335d1c70223bda1a5c1a782a\"",
   "items": [],
   "last_changed_at": "2026-06-05T11:03:27.549309Z",
-  "last_checked_at": "2026-12-22T03:04:32.074612Z",
+  "last_checked_at": "2026-12-23T05:08:59.876941Z",
   "last_error": null,
-  "last_modified": "Tue, 22 Dec 2026 02:35:08 GMT",
-  "last_success_at": "2026-12-22T03:04:32.074612Z",
+  "last_modified": "Wed, 23 Dec 2026 00:57:21 GMT",
+  "last_success_at": "2026-12-23T05:08:59.876941Z",
   "link": "https://getcomics.org/search/skinbreaker/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
