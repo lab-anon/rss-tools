@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"62936edc335d1c70223bda1a5c1a782a\"",
+  "etag": "W/\"a71634e837afba87b844ab397fa2aff6\"",
   "items": [],
   "last_changed_at": "2026-09-27T07:43:20.521712Z",
-  "last_checked_at": "2026-12-23T05:08:59.876941Z",
+  "last_checked_at": "2026-12-24T05:52:07.411544Z",
   "last_error": null,
-  "last_modified": "Wed, 23 Dec 2026 00:57:21 GMT",
-  "last_success_at": "2026-12-23T05:08:59.876941Z",
+  "last_modified": "Thu, 24 Dec 2026 02:59:37 GMT",
+  "last_success_at": "2026-12-24T05:52:07.411544Z",
   "link": "https://getcomics.org/search/house+slaughter/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",

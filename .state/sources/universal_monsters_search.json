@@ -1,6 +1,14 @@
 {
-  "etag": "W/\"62936edc335d1c70223bda1a5c1a782a\"",
+  "etag": "W/\"a71634e837afba87b844ab397fa2aff6\"",
   "items": [
+    {
+      "item_xml": "<item xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:wp9=\"com-wordpress:feed-additions:1\">\n\t\t<title>Universal Monsters \u2013 The Bride of Frankenstein Lives #3 (2026)</title>\n\t\t<link>https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-3-2026/</link>\n\t\t\t\t\t<comments>https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-3-2026/#respond</comments>\n\t\t\n\t\t<dc:creator>The Comic Guy</dc:creator>\n\t\t<pubDate>Thu, 24 Dec 2026 02:46:11 +0000</pubDate>\n\t\t\t\t<category>Other Comics</category>\n\t\t<category>0-Day</category>\n\t\t<category>Image Comics</category>\n\t\t<category>Universal Monsters</category>\n\t\t<guid isPermaLink=\"false\" />\n\n\t\t\t\t\t<description>&lt;p&gt;GetComics.info ~&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 139 MB&lt;/p&gt;\n&lt;p&gt;THE HANDS OF A LOVER The Bride\u2019s search leads her to another missing woman... and it is clear that there are cruelties yet to come to light...&lt;/p&gt;\n&lt;p&gt;The post &lt;a href=\"https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-3-2026/\"&gt;Universal Monsters &amp;#8211; The Bride of Frankenstein Lives #3 (2026)&lt;/a&gt; appeared first on &lt;a href=\"https://getcomics.org\"&gt;GetComics&lt;/a&gt;&lt;/p&gt;\n</description>\n\t\t\n\t\t\t\t\t<wfw:commentRss>https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-3-2026/feed/</wfw:commentRss>\n\t\t\t<slash:comments>0</slash:comments>\n\t\t\n\t\t\n\t\t<wp9:post-id>414146</wp9:post-id>\t</item>\n\t\t",
+      "link": "https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-3-2026/",
+      "normalized_link": "https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-3-2026",
+      "published_at": "2026-12-24T02:46:11Z",
+      "stable_id": "b237a1d84c3cfb306d1b25487c69684d4ccefdd689fc9c6bd888a87493b35b10",
+      "title": "Universal Monsters \u2013 The Bride of Frankenstein Lives #3 (2026)"
+    },
     {
       "item_xml": "<item xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:wp9=\"com-wordpress:feed-additions:1\">\n\t\t<title>Universal Monsters \u2013 The Bride of Frankenstein Lives #2 (2026)</title>\n\t\t<link>https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-2-2026/</link>\n\t\t\t\t\t<comments>https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-2-2026/#respond</comments>\n\t\t\n\t\t<dc:creator>The Comic Guy</dc:creator>\n\t\t<pubDate>Sun, 29 Nov 2026 14:14:38 +0000</pubDate>\n\t\t\t\t<category>Other Comics</category>\n\t\t<category>0-Day</category>\n\t\t<category>Image Comics</category>\n\t\t<category>Universal Monsters</category>\n\t\t<guid isPermaLink=\"false\" />\n\n\t\t\t\t\t<description>&lt;p&gt;GetComics.info ~&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2026 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 153 MB&lt;/p&gt;\n&lt;p&gt;THE FACE OF A LOVER. The mystery of The Bride continues to unravel as she pieces together her true origins. But there are those in town surprised to see a woman walking around with her face...&lt;/p&gt;\n&lt;p&gt;The post &lt;a href=\"https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-2-2026/\"&gt;Universal Monsters &amp;#8211; The Bride of Frankenstein Lives #2 (2026)&lt;/a&gt; appeared first on &lt;a href=\"https://getcomics.org\"&gt;GetComics&lt;/a&gt;&lt;/p&gt;\n</description>\n\t\t\n\t\t\t\t\t<wfw:commentRss>https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-2-2026/feed/</wfw:commentRss>\n\t\t\t<slash:comments>0</slash:comments>\n\t\t\n\t\t\n\t\t<wp9:post-id>411914</wp9:post-id>\t</item>\n\t\t",
       "link": "https://getcomics.org/other-comics/universal-monsters-the-bride-of-frankenstein-lives-2-2026/",
@@ -10,11 +18,11 @@
       "title": "Universal Monsters \u2013 The Bride of Frankenstein Lives #2 (2026)"
     }
   ],
-  "last_changed_at": "2026-12-13T23:33:01.661839Z",
-  "last_checked_at": "2026-12-23T05:08:59.876941Z",
+  "last_changed_at": "2026-12-24T05:52:07.411544Z",
+  "last_checked_at": "2026-12-24T05:52:07.411544Z",
   "last_error": null,
-  "last_modified": "Wed, 23 Dec 2026 00:57:21 GMT",
-  "last_success_at": "2026-12-23T05:08:59.876941Z",
+  "last_modified": "Thu, 24 Dec 2026 02:59:37 GMT",
+  "last_success_at": "2026-12-24T05:52:07.411544Z",
   "link": "https://getcomics.org/search/universal+monsters/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
