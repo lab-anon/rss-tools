@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"7f0859f3fd47c19ff8b5fcaf552c5eba\"",
+  "etag": "W/\"98afdb5199b265059b8419ed7d7e8ade\"",
   "items": [
     {
       "item_xml": "<item xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:wp9=\"com-wordpress:feed-additions:1\">\n\t\t<title>The Legend of Batman Vol. 2 \u2013 Zero Year, Part 2 (2024)</title>\n\t\t<link>https://getcomics.org/dc/the-legend-of-batman-vol-2-zero-year-part-2-2024/</link>\n\t\t\t\t\t<comments>https://getcomics.org/dc/the-legend-of-batman-vol-2-zero-year-part-2-2024/#respond</comments>\n\t\t\n\t\t<dc:creator>The Comic Guy</dc:creator>\n\t\t<pubDate>Fri, 25 Dec 2026 07:42:13 +0000</pubDate>\n\t\t\t\t<category>DC Comics</category>\n\t\t<category>Batman</category>\n\t\t<category>Non 0-Day</category>\n\t\t<category>TPB</category>\n\t\t<guid isPermaLink=\"false\">https://getcomics.org/?p=414557</guid>\n\n\t\t\t\t\t<description>&lt;p&gt;GetComics.info ~&lt;/p&gt;\n&lt;p style=\"text-align: center;\"&gt;&lt;strong&gt;Year : &lt;/strong&gt;2024 &amp;#124; &lt;strong&gt;Size :&lt;/strong&gt; 257 MB&lt;/p&gt;\n&lt;p&gt;With the Red Hood Gang\u2019scrime wave seemingly at an end, Batman has to face the dual threat of Doctor Death and the Riddler. Aided by allies Jim Gordon and Lucius Fox, Batman faces a desperate battle to take back control of Gotham City power supply and stop the catacombs from being flooded. But will the memories that haunt Bruce Wayne help or hinder his vital mission?&lt;/p&gt;\n&lt;p&gt;The post &lt;a href=\"https://getcomics.org/dc/the-legend-of-batman-vol-2-zero-year-part-2-2024/\"&gt;The Legend of Batman Vol. 2 &amp;#8211; Zero Year, Part 2 (2024)&lt;/a&gt; appeared first on &lt;a href=\"https://getcomics.org\"&gt;GetComics&lt;/a&gt;&lt;/p&gt;\n</description>\n\t\t\n\t\t\t\t\t<wfw:commentRss>https://getcomics.org/dc/the-legend-of-batman-vol-2-zero-year-part-2-2024/feed/</wfw:commentRss>\n\t\t\t<slash:comments>0</slash:comments>\n\t\t\n\t\t\n\t\t<wp9:post-id>414557</wp9:post-id>\t</item>\n\t\t",
@@ -1179,10 +1179,10 @@
     }
   ],
   "last_changed_at": "2026-12-25T13:14:34.396702Z",
-  "last_checked_at": "2026-12-25T13:14:34.396702Z",
+  "last_checked_at": "2026-12-25T19:36:35.159091Z",
   "last_error": null,
-  "last_modified": "Fri, 25 Dec 2026 08:21:27 GMT",
-  "last_success_at": "2026-12-25T13:14:34.396702Z",
+  "last_modified": "Fri, 25 Dec 2026 14:49:04 GMT",
+  "last_success_at": "2026-12-25T19:36:35.159091Z",
   "link": "https://getcomics.org/tag/tpb/feed/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
