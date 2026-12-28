@@ -1,11 +1,11 @@
 {
-  "etag": null,
+  "etag": "W/\"47d7861248873c4aa8d7c9dcc49fa432\"",
   "items": [],
   "last_changed_at": "2026-07-20T15:36:19.326448Z",
-  "last_checked_at": "2026-12-28T07:49:11.501143Z",
-  "last_error": "mismatched tag: line 93, column 2",
-  "last_modified": null,
-  "last_success_at": "2026-12-26T04:57:18.994255Z",
+  "last_checked_at": "2026-12-28T18:41:35.012672Z",
+  "last_error": null,
+  "last_modified": "Sun, 27 Dec 2026 00:03:53 GMT",
+  "last_success_at": "2026-12-28T18:41:35.012672Z",
   "link": "https://tomosmanga.com/search/kaiju/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
