@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"d98a83187189fe0725f373170f3944d1\"",
+  "etag": "W/\"2ed88deff0c9b40f5ff103971cb878d4\"",
   "items": [],
   "last_changed_at": "2026-11-03T21:35:30.298266Z",
-  "last_checked_at": "2026-12-29T02:13:06.537982Z",
-  "last_error": "The read operation timed out",
-  "last_modified": "Sun, 27 Dec 2026 02:27:37 GMT",
-  "last_success_at": "2026-12-27T20:26:36.759774Z",
+  "last_checked_at": "2026-12-29T10:31:47.677675Z",
+  "last_error": null,
+  "last_modified": "Tue, 29 Dec 2026 10:14:40 GMT",
+  "last_success_at": "2026-12-29T10:31:47.677675Z",
   "link": "https://getcomics.org/search/hello+darkness/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
