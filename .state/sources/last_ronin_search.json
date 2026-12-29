@@ -1,11 +1,11 @@
 {
-  "etag": "W/\"ca573c1d21e3413d74f837087b553aa1\"",
+  "etag": "W/\"309dc8d4f37986a627b37eeda66c2336\"",
   "items": [],
   "last_changed_at": "2026-08-15T23:21:07.502356Z",
-  "last_checked_at": "2026-12-26T21:29:20.437410Z",
+  "last_checked_at": "2026-12-29T02:13:06.537982Z",
   "last_error": null,
-  "last_modified": "Sat, 26 Dec 2026 09:55:07 GMT",
-  "last_success_at": "2026-12-26T21:29:20.437410Z",
+  "last_modified": "Mon, 28 Dec 2026 12:34:33 GMT",
+  "last_success_at": "2026-12-29T02:13:06.537982Z",
   "link": "https://getcomics.org/search/last+ronin/feed/rss2/",
   "namespaces": {
     "atom": "http://www.w3.org/2005/Atom",
